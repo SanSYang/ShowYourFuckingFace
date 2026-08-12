@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 相机顶部取景器凸起 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,40h16v6h-16z" />
+    <!-- 相机机身（圆角矩形） -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,46h32a4,4 0 0 1 4,4v20a4,4 0 0 1 -4,4h-32a4,4 0 0 1 -4,-4v-20a4,4 0 0 1 4,-4z" />
+    <!-- 镜头外圈 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,51a9,9 0 1 1 0,18a9,9 0 1 1 0,-18z" />
+    <!-- 镜头孔（透明挖空，主题图标亦可呈现） -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,56a4,4 0 1 1 0,8a4,4 0 1 1 0,-8z" />
+    <!-- 镜头高光 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50.5,56.8a1.6,1.6 0 1 1 0,3.2a1.6,1.6 0 1 1 0,-3.2z" />
+</vector>

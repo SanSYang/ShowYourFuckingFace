@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Show Your Fucking Face</string>
+    <string name="camera_monitor_channel_name">摄像头监控</string>
+    <string name="camera_monitor_channel_desc">前台服务常驻通知</string>
+    <string name="camera_monitor_notification_title">监控服务运行中</string>
+    <string name="camera_monitor_notification_text">正在后台监控摄像头</string>
+    <string name="camera_alert_channel_name">摄像头使用提醒</string>
+    <string name="camera_alert_channel_desc">检测到摄像头被使用时的提醒</string>
+    <string name="camera_alert_title">⚠️ 检测到摄像头被使用</string>
+    <string name="camera_alert_text">%1$s 正在使用摄像头（设备: %2$s）</string>
+    <string name="camera_alert_stop_action">停止响铃</string>
+    <string name="unknown_app">未知应用</string>
+    <string name="poll_interval_status_format">当前：%1$d 秒</string>
+    <string name="poll_interval_off">已关闭</string>
+    <string name="poll_interval_dialog_title">轮询探测间隔</string>
+    <string name="monitored_apps_title">监控应用</string>
+    <string name="monitored_apps_status_format">已选择 %1$d 个应用</string>
+    <string name="monitored_apps_status_none">未选择（不监控任何应用）</string>
+    <string name="monitored_apps_desc">仅当勾选的应用使用摄像头时才提醒</string>
+    <string name="monitored_apps_button">选择</string>
+    <string name="monitored_apps_dialog_title">选择要监控的应用</string>
+    <string name="black_screen_hang_up_action">息屏挂机</string>
+    <string name="black_screen_exit_action">退出挂机</string>
+</resources>
